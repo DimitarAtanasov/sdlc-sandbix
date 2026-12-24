@@ -1,0 +1,12 @@
+# Working files. They can hold private sources and drafts, so they stay local.
+/workspace/*
+!/workspace/.gitkeep
+/tasks/
+/research/
+/drafts/
+/reviews/
+/handoffs/
+/outbox/
+/logs/
+/.claude/settings.local.json
+__pycache__/
