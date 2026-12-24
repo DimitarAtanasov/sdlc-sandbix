@@ -13,6 +13,12 @@ Sandbox marketplace for the AI SDLC plugin framework.
   loop graph and later the recorded run; three loop agents (advisor, producer, runner); a typed project memory in
   `docs/memory/` and an optional Graphify code map (`brain-index`). Optional; independent of the other two.
 
+## Teams
+
+- **[ai-agent-team](teams/ai-agent-team/)** - a standalone project, not a plugin. A lead, researcher, writer and independent
+  reviewer turn a goal into a sourced document, with hooks enforcing the handoffs and approvals. Start Claude Code inside
+  that folder.
+
 ## Install (works entirely from the Claude Code mobile/web app - no local CLI needed)
 
 ```
